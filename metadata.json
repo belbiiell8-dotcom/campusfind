@@ -1,0 +1,6 @@
+{
+  "name": "CampusFind",
+  "description": "Sistem Informasi Barang Hilang dan Ditemukan Kampus terpadu dilengkapi fitur Smart Match berbasis kemiripan nama, kategori, dan lokasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

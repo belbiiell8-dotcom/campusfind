@@ -1,0 +1,15 @@
+# Guard directories from direct folder scanning indexations
+Options -Indexes
+
+# Security: Prevent executing scripts or PHP inside assets/uploads folder
+<FilesMatch "\.(php|phtml|php3|php4|php5|php6|php7|php8|phps|pl|py|cgi|sh|xml)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# Enable URL Rewriter Engine for clean parameters if required (Optional helper)
+RewriteEngine On
+RewriteBase /
+
+# Prevent direct access to systemic backend subdirectories
+RewriteRule ^(config|controllers|models|views|middleware|helpers|database)/ - [F,L]
